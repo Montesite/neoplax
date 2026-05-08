@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Neoplax</title>
+  <meta name="description" content="Neoplax — beleza que inspira confiança. Produtos para cabeleireiros, pentes, escovas, capas, borrifadores e farmacêuticos pensados para a saúde e beleza feminina.">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#D85B7E">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Neoplax">
+  <meta property="og:description" content="Beleza que inspira confiança. Produtos para cabeleireiros e cuidado feminino.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.neoplaxx.com.br/">
+  <meta property="og:image" content="images/og-image.png">
+  <meta property="og:locale" content="pt_BR">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Neoplax">
+  <meta name="twitter:description" content="Beleza que inspira confiança. Produtos para cabeleireiros e cuidado feminino.">
+  <meta name="twitter:image" content="images/og-image.png">
+
+  <!-- Schema.org -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Neoplax",
+    "legalName": "Neoplax Serviços e Comercio Ltda",
+    "image": "https://www.neoplaxx.com.br/images/logo.png",
+    "url": "https://www.neoplaxx.com.br",
+    "telephone": "+55-11-93326-4264",
+    "email": "fr_plast@hotmail.com",
+    "taxID": "52.856.949/0001-91",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Av. das Garoupas, 401 G02",
+      "addressLocality": "São Paulo",
+      "addressRegion": "SP",
+      "addressCountry": "BR"
+    },
+    "openingHoursSpecification": [{
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
+      "opens": "08:00",
+      "closes": "17:00"
+    }],
+    "slogan": "Beleza que inspira confiança"
+  }
+  </script>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="images/favicon.png">
+  <link rel="apple-touch-icon" href="images/favicon.png">
+
+  <!-- Fontes -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Ícones -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== BARRA DE PROGRESSO DE SCROLL ===== -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- ===== HEADER ===== -->
+  <header id="header" aria-label="Cabeçalho do site">
+    <div class="container header-container">
+      <a href="#inicio" class="logo" aria-label="Neoplax — Início">
+        <img src="images/logo.png" alt="Neoplax — beleza que inspira confiança" class="logo-img">
+      </a>
+      <nav class="desktop-nav" aria-label="Navegação principal">
+        <a href="#inicio">Início</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#produtos">Produtos</a>
+        <a href="#contato">Contato</a>
+      </nav>
+      <a href="https://wa.me/5511933264264?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Neoplax%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." class="header-whatsapp" target="_blank" rel="noopener noreferrer">
+        <i class="fab fa-whatsapp" aria-hidden="true"></i> WhatsApp
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== MENU MOBILE ===== -->
+  <nav id="navMenu" class="mobile-nav" aria-label="Menu mobile" aria-hidden="true">
+    <a href="#inicio" class="nav-link">Início</a>
+    <a href="#sobre" class="nav-link">Sobre</a>
+    <a href="#produtos" class="nav-link">Produtos</a>
+    <a href="#contato" class="nav-link">Contato</a>
+    <a href="https://wa.me/5511933264264" class="nav-link nav-wpp" target="_blank" rel="noopener noreferrer">
+      <i class="fab fa-whatsapp" aria-hidden="true"></i> WhatsApp
+    </a>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section id="inicio" class="hero">
+    <div class="hero-bg" aria-hidden="true"></div>
+    <div class="hero-particulas" id="heroParticulas" aria-hidden="true"></div>
+    <div class="container hero-conteudo" id="heroConteudo">
+      <span class="hero-tagline">Beleza que inspira confiança</span>
+      <h1 class="shimmer-texto">Neoplax</h1>
+      <h2>Cuidado, beleza e saúde feminina em produtos pensados para acompanhar cada mulher em sua jornada.</h2>
+      <div class="hero-botoes">
+        <a href="https://wa.me/5511933264264?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Neoplax%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." class="btn-primario" target="_blank" rel="noopener noreferrer">
+          <i class="fab fa-whatsapp" aria-hidden="true"></i> Fale conosco
+        </a>
+        <a href="#produtos" class="btn-contorno">
+          Conhecer produtos
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SOBRE ===== -->
+  <section id="sobre" class="sobre">
+    <div class="container">
+      <div class="cabecalho-secao fade-in">
+        <span class="etiqueta">Sobre nós</span>
+        <h2>Uma marca que celebra a força feminina</h2>
+        <p>Em 2023 nasceu a Neoplax, fruto de um sonho: criar uma marca que fosse mais do que produtos femininos — um verdadeiro convite ao cuidado e à confiança.</p>
+      </div>
+
+      <div class="historia fade-in">
+        <p>Desde o início, a empresa se dedicou a unir <strong>saúde e beleza</strong>, entendendo que a verdadeira transformação acontece quando estética e bem-estar caminham lado a lado. Inspirada pela força e diversidade das mulheres, a Neoplax surgiu com o propósito de oferecer soluções que não apenas realçam a aparência, mas também fortalecem a autoestima e a saúde da mulher.</p>
+        <p>Cada produto foi pensado como um gesto de carinho, um detalhe que transmite segurança e celebra a autenticidade feminina. Com o slogan <em>"Beleza que inspira confiança"</em>, a marca consolidou sua identidade: ser uma parceira na jornada de cada mulher, ajudando-a a se sentir mais confiante, saudável e radiante.</p>
+        <p>Hoje, a Neoplax segue crescendo com a mesma essência que a fez nascer: cuidar da mulher em sua totalidade, oferecendo beleza com propósito e saúde com responsabilidade.</p>
+      </div>
+
+      <div class="mvv-grid">
+        <article class="mvv-card fade-in">
+          <div class="mvv-icone"><i class="fas fa-bullseye" aria-hidden="true"></i></div>
+          <h3>Missão</h3>
+          <p>Cuidar da beleza e da saúde da mulher com produtos que vão além da estética: que revelam confiança, despertam autoestima e celebram a força feminina em todas as suas formas.</p>
+        </article>
+
+        <article class="mvv-card fade-in">
+          <div class="mvv-icone"><i class="fas fa-eye" aria-hidden="true"></i></div>
+          <h3>Visão</h3>
+          <p>Transformar a experiência da beleza e saúde em um ato de cuidado e inspiração, tornando a Neoplax uma marca que acompanha a mulher em sua jornada de vida, oferecendo soluções que unem elegância, bem-estar e autenticidade.</p>
+        </article>
+
+        <article class="mvv-card destaque fade-in">
+          <div class="mvv-icone"><i class="fas fa-heart" aria-hidden="true"></i></div>
+          <h3>Valores</h3>
+          <ul class="mvv-valores">
+            <li><strong>Confiança que inspira:</strong> cada produto é desenvolvido para transmitir segurança e credibilidade.</li>
+            <li><strong>Beleza com saúde:</strong> unir estética e cuidado, porque a verdadeira beleza nasce do bem-estar.</li>
+            <li><strong>Inovação constante:</strong> novidades que tragam mais qualidade e experiências únicas.</li>
+            <li><strong>Sustentabilidade consciente:</strong> cuidar da beleza sem esquecer do planeta.</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PRODUTOS ===== -->
+  <section id="produtos" class="produtos">
+    <div class="container">
+      <div class="cabecalho-secao claro fade-in">
+        <span class="etiqueta claro">Nossos produtos</span>
+        <h2>Linha completa para beleza e cuidado feminino</h2>
+        <p>Soluções pensadas para profissionais da beleza e para o cuidado diário da mulher</p>
+      </div>
+
+      <div class="produtos-grid">
+        <article class="produto-card fade-in">
+          <div class="produto-icone"><i class="fas fa-comb" aria-hidden="true"></i></div>
+          <h3>Pentes</h3>
+          <p>Linha de pentes desenvolvida com acabamento cuidadoso para cabeleireiros e uso diário.</p>
+        </article>
+
+        <article class="produto-card fade-in">
+          <div class="produto-icone"><i class="fas fa-brush" aria-hidden="true"></i></div>
+          <h3>Escovas</h3>
+          <p>Escovas para diferentes tipos de cabelo, com ergonomia e durabilidade pensadas para o profissional.</p>
+        </article>
+
+        <article class="produto-card fade-in">
+          <div class="produto-icone"><i class="fas fa-shirt" aria-hidden="true"></i></div>
+          <h3>Capas para salão</h3>
+          <p>Capas de corte e coloração desenvolvidas para conforto do cliente e praticidade do cabeleireiro.</p>
+        </article>
+
+        <article class="produto-card fade-in">
+          <div class="produto-icone"><i class="fas fa-spray-can" aria-hidden="true"></i></div>
+          <h3>Borrifadores</h3>
+          <p>Borrifadores com nebulização eficiente, ideais para o dia a dia em salões de beleza.</p>
+        </article>
+
+        <article class="produto-card fade-in">
+          <div class="produto-icone"><i class="fas fa-prescription-bottle" aria-hidden="true"></i></div>
+          <h3>Aplicador de creme vaginal</h3>
+          <p>Produto farmacêutico pensado para uso seguro, prático e confortável, contribuindo para a saúde íntima feminina.</p>
+        </article>
+
+        <article class="produto-card fade-in">
+          <div class="produto-icone"><i class="fas fa-leaf" aria-hidden="true"></i></div>
+          <h3>Linha farmacêutica</h3>
+          <p>Soluções farmacêuticas desenvolvidas com foco no cuidado e bem-estar feminino.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MERCADO ===== -->
+  <section class="mercado">
+    <div class="container mercado-container">
+      <div class="mercado-texto fade-in">
+        <span class="etiqueta">Mercado de atuação</span>
+        <h2>Beleza e saúde feminina</h2>
+        <p>A Neoplax atua diretamente no segmento de beleza e saúde da mulher, atendendo profissionais de salões de beleza, distribuidores e o público feminino que busca produtos com qualidade, segurança e cuidado.</p>
+        <p>Combinamos design pensado, matérias-primas selecionadas e desenvolvimento contínuo para entregar itens que reforçam a confiança e o bem-estar em cada uso.</p>
+      </div>
+      <div class="mercado-numeros">
+        <div class="numero-card reveal-zoom">
+          <strong data-counter="2023" data-from="2000">2023</strong>
+          <span>Ano de fundação</span>
+        </div>
+        <div class="numero-card reveal-zoom">
+          <strong data-counter="6" data-prefix="+">+6</strong>
+          <span>Linhas de produto</span>
+        </div>
+        <div class="numero-card reveal-zoom">
+          <strong data-counter="100" data-suffix="%">100%</strong>
+          <span>Foco em cuidado feminino</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTATO ===== -->
+  <section id="contato" class="contato">
+    <div class="container">
+      <div class="cabecalho-secao fade-in">
+        <span class="etiqueta">Fale conosco</span>
+        <h2>Entre em contato</h2>
+        <p>Tire dúvidas, solicite orçamento ou conheça mais sobre nossas linhas de produto</p>
+      </div>
+
+      <div class="contato-grid">
+        <div class="contato-info">
+          <article class="contato-card">
+            <div class="contato-icone"><i class="fas fa-phone" aria-hidden="true"></i></div>
+            <div>
+              <h3>Telefone</h3>
+              <p><a href="tel:+5511933264264">(11) 93326-4264</a></p>
+            </div>
+          </article>
+
+          <article class="contato-card">
+            <div class="contato-icone"><i class="fas fa-envelope" aria-hidden="true"></i></div>
+            <div>
+              <h3>E-mail</h3>
+              <p><a href="mailto:fr_plast@hotmail.com">fr_plast@hotmail.com</a></p>
+            </div>
+          </article>
+
+          <article class="contato-card">
+            <div class="contato-icone"><i class="fas fa-map-marker-alt" aria-hidden="true"></i></div>
+            <div>
+              <h3>Endereço</h3>
+              <p>Av. das Garoupas, 401 G02<br>Balneário São Francisco</p>
+            </div>
+          </article>
+
+          <article class="contato-card">
+            <div class="contato-icone"><i class="fas fa-clock" aria-hidden="true"></i></div>
+            <div>
+              <h3>Horário de atendimento</h3>
+              <p>Segunda a sexta, das 8h às 17h</p>
+            </div>
+          </article>
+
+          <a href="https://wa.me/5511933264264?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Neoplax%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." class="btn-wpp-cta" target="_blank" rel="noopener noreferrer">
+            <i class="fab fa-whatsapp" aria-hidden="true"></i> Falar pelo WhatsApp
+          </a>
+        </div>
+
+        <div class="contato-form-box fade-in">
+          <h3><i class="fas fa-paper-plane" aria-hidden="true"></i> Envie sua mensagem</h3>
+          <p class="form-subtitulo">Preencha e retornamos em até 24h úteis</p>
+          <form id="contatoForm" novalidate>
+            <div class="campo-grupo">
+              <label for="nome">Nome <span class="obrigatorio">*</span></label>
+              <input type="text" id="nome" name="nome" required placeholder="Seu nome">
+            </div>
+            <div class="campo-duplo">
+              <div class="campo-grupo">
+                <label for="telefone">Telefone <span class="obrigatorio">*</span></label>
+                <input type="tel" id="telefone" name="telefone" required placeholder="(XX) XXXXX-XXXX">
+              </div>
+              <div class="campo-grupo">
+                <label for="email">E-mail <span class="obrigatorio">*</span></label>
+                <input type="email" id="email" name="email" required placeholder="seu@email.com">
+              </div>
+            </div>
+            <div class="campo-grupo">
+              <label for="mensagem">Mensagem <span class="obrigatorio">*</span></label>
+              <textarea id="mensagem" name="mensagem" rows="4" required placeholder="Como podemos te ajudar?"></textarea>
+            </div>
+            <button type="submit" class="btn-primario btn-form">
+              <i class="fas fa-paper-plane" aria-hidden="true"></i> Enviar mensagem
+            </button>
+            <div class="form-sucesso" id="formSucesso" role="alert" hidden>
+              <i class="fas fa-check-circle" aria-hidden="true"></i> Mensagem registrada! Entraremos em contato em breve.
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-conteudo">
+        <div class="footer-marca">
+          <img src="images/logo.png" alt="Neoplax" class="footer-logo" loading="lazy">
+          <p>Beleza que inspira confiança. Produtos pensados para a saúde e o bem-estar feminino.</p>
+        </div>
+        <div class="footer-links-col">
+          <h4>Navegação</h4>
+          <nav aria-label="Links do rodapé">
+            <a href="#inicio">Início</a>
+            <a href="#sobre">Sobre</a>
+            <a href="#produtos">Produtos</a>
+            <a href="#contato">Contato</a>
+          </nav>
+        </div>
+        <div class="footer-contato-col">
+          <h4>Contato</h4>
+          <p><i class="fas fa-phone" aria-hidden="true"></i><a href="tel:+5511933264264">(11) 93326-4264</a></p>
+          <p><i class="fas fa-envelope" aria-hidden="true"></i><a href="mailto:fr_plast@hotmail.com">fr_plast@hotmail.com</a></p>
+          <p><i class="fas fa-map-marker-alt" aria-hidden="true"></i>Av. das Garoupas, 401 G02 — Balneário São Francisco</p>
+          <p><i class="fas fa-id-card" aria-hidden="true"></i>CNPJ 52.856.949/0001-91</p>
+        </div>
+      </div>
+      <div class="footer-base">
+        <p>© 2025 Neoplax Serviços e Comércio Ltda · Todos os direitos reservados</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp flutuante (sem animação) -->
+  <a href="https://wa.me/5511933264264?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Neoplax%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." class="whatsapp-flutuante" target="_blank" rel="noopener noreferrer" aria-label="Falar com a Neoplax pelo WhatsApp">
+    <i class="fab fa-whatsapp" aria-hidden="true"></i>
+  </a>
+
+  <!-- Voltar ao topo -->
+  <button id="voltarTopo" class="voltar-topo" aria-label="Voltar ao topo">
+    <i class="fas fa-chevron-up" aria-hidden="true"></i>
+  </button>
+
+  <!-- Rodapé MonteSite - Atualização Automática -->
+  <div id="montesite-footer-badge"></div>
+  <script src="https://vaabpicspdbolvutnscp.supabase.co/functions/v1/get-footer-iframe"></script>
+
+  <script>
+    const reduzirMov = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    // Header scroll + barra de progresso de scroll
+    const header = document.getElementById('header');
+    const btnTopo = document.getElementById('voltarTopo');
+    const scrollProgress = document.getElementById('scrollProgress');
+    window.addEventListener('scroll', () => {
+      const y = window.scrollY;
+      header.classList.toggle('rolado', y > 40);
+      if (btnTopo) btnTopo.classList.toggle('visivel', y > 400);
+      if (scrollProgress) {
+        const docH = document.documentElement.scrollHeight - window.innerHeight;
+        const pct = docH > 0 ? Math.min((y / docH) * 100, 100) : 0;
+        scrollProgress.style.width = pct + '%';
+      }
+    }, { passive: true });
+
+    if (btnTopo) {
+      btnTopo.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+    }
+
+    // Menu mobile
+    const menuToggle = document.getElementById('menuToggle');
+    const navMenu = document.getElementById('navMenu');
+    if (menuToggle && navMenu) {
+      menuToggle.addEventListener('click', () => {
+        const aberto = navMenu.classList.toggle('aberto');
+        menuToggle.classList.toggle('ativo', aberto);
+        menuToggle.setAttribute('aria-expanded', String(aberto));
+        navMenu.setAttribute('aria-hidden', String(!aberto));
+      });
+      navMenu.querySelectorAll('.nav-link').forEach(link => {
+        link.addEventListener('click', () => {
+          navMenu.classList.remove('aberto');
+          menuToggle.classList.remove('ativo');
+          menuToggle.setAttribute('aria-expanded', 'false');
+          navMenu.setAttribute('aria-hidden', 'true');
+        });
+      });
+    }
+
+    // Stagger delay nos grids (efeito cascata)
+    document.querySelectorAll('.mvv-grid .fade-in, .produtos-grid .fade-in, .mercado-numeros .reveal-zoom').forEach((el, i) => {
+      el.style.transitionDelay = (i * 110) + 'ms';
+    });
+
+    // Fade-in / reveal observer
+    const animObserver = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          e.target.classList.add('visivel');
+          animObserver.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.fade-in, .reveal-left, .reveal-right, .reveal-up, .reveal-zoom').forEach(el => animObserver.observe(el));
+
+    // Contador animado nos números do mercado
+    const counterObserver = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (!e.isIntersecting) return;
+        const el = e.target;
+        const alvo = parseInt(el.dataset.counter, 10);
+        const inicio = parseInt(el.dataset.from || '0', 10);
+        const prefixo = el.dataset.prefix || '';
+        const sufixo = el.dataset.suffix || '';
+        const duracao = 1600;
+        if (reduzirMov) {
+          el.textContent = prefixo + alvo + sufixo;
+          counterObserver.unobserve(el);
+          return;
+        }
+        const t0 = performance.now();
+        const animar = (t) => {
+          const p = Math.min((t - t0) / duracao, 1);
+          const eased = 1 - Math.pow(1 - p, 3);
+          const valor = Math.round(inicio + (alvo - inicio) * eased);
+          el.textContent = prefixo + valor + sufixo;
+          if (p < 1) requestAnimationFrame(animar);
+        };
+        requestAnimationFrame(animar);
+        counterObserver.unobserve(el);
+      });
+    }, { threshold: 0.5 });
+    document.querySelectorAll('[data-counter]').forEach(el => {
+      el.textContent = (el.dataset.prefix || '') + (el.dataset.from || '0') + (el.dataset.suffix || '');
+      counterObserver.observe(el);
+    });
+
+    // Partículas douradas no hero
+    const heroParticulas = document.getElementById('heroParticulas');
+    if (heroParticulas && !reduzirMov) {
+      const QTD = 18;
+      for (let i = 0; i < QTD; i++) {
+        const p = document.createElement('span');
+        p.className = 'particula';
+        const tam = 3 + Math.random() * 6;
+        p.style.width = tam + 'px';
+        p.style.height = tam + 'px';
+        p.style.left = (Math.random() * 100) + '%';
+        p.style.animationDuration = (8 + Math.random() * 10) + 's';
+        p.style.animationDelay = (Math.random() * 8) + 's';
+        p.style.opacity = (0.4 + Math.random() * 0.5).toFixed(2);
+        heroParticulas.appendChild(p);
+      }
+    }
+
+    // Parallax sutil do mouse no hero
+    const heroConteudo = document.getElementById('heroConteudo');
+    const heroSec = document.getElementById('inicio');
+    if (heroConteudo && heroSec && !reduzirMov && window.matchMedia('(min-width: 961px)').matches) {
+      heroSec.addEventListener('mousemove', (ev) => {
+        const r = heroSec.getBoundingClientRect();
+        const x = (ev.clientX - r.left) / r.width - 0.5;
+        const y = (ev.clientY - r.top) / r.height - 0.5;
+        heroConteudo.style.transform = `translate(${x * 14}px, ${y * 10}px)`;
+      });
+      heroSec.addEventListener('mouseleave', () => {
+        heroConteudo.style.transform = '';
+      });
+    }
+
+    // Tilt 3D nos cards (mvv + produtos)
+    if (!reduzirMov && window.matchMedia('(min-width: 961px)').matches) {
+      document.querySelectorAll('.mvv-card, .produto-card').forEach(card => {
+        card.addEventListener('mousemove', (ev) => {
+          const r = card.getBoundingClientRect();
+          const x = (ev.clientX - r.left) / r.width - 0.5;
+          const y = (ev.clientY - r.top) / r.height - 0.5;
+          card.style.transform = `perspective(800px) rotateX(${-y * 6}deg) rotateY(${x * 8}deg) translateY(-6px)`;
+        });
+        card.addEventListener('mouseleave', () => {
+          card.style.transform = '';
+        });
+      });
+    }
+
+    // Form (mock — apenas registra visualmente; integre formspree/api depois)
+    const form = document.getElementById('contatoForm');
+    if (form) {
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        document.getElementById('formSucesso').hidden = false;
+        form.reset();
+      });
+    }
+  </script>
+</body>
+</html>
