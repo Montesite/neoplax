@@ -530,11 +530,11 @@ ul { list-style: none; }
   display: inline-block;
   font-family: var(--fonte-corpo);
   font-size: 0.85rem;
-  font-weight: 500;
+  font-weight: 600;
   letter-spacing: 0.22em;
   text-transform: uppercase;
-  color: var(--dourado-escuro);
-  background: rgba(232, 177, 86, 0.16);
+  color: var(--rosa-escuro);
+  background: rgba(216, 91, 126, 0.1);
   padding: 8px 22px;
   border-radius: 99px;
   margin-bottom: 28px;
@@ -706,6 +706,130 @@ ul { list-style: none; }
   color: rgba(255, 255, 255, 0.84);
   font-size: 0.9rem;
   line-height: 1.6;
+}
+
+/* ===== VITRINE CTA ===== */
+.vitrine-cta {
+  background: linear-gradient(135deg, var(--rosa) 0%, var(--rosa-escuro) 100%);
+  padding: 100px 0;
+  overflow: hidden;
+}
+
+.vitrine-cta-container {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr auto;
+  align-items: center;
+  gap: 48px;
+}
+
+.vitrine-cta-icone {
+  display: none;
+}
+
+.vitrine-cta-texto .etiqueta {
+  background: rgba(255,255,255,0.2);
+  color: #fff;
+  border-color: rgba(255,255,255,0.3);
+}
+
+.vitrine-cta-texto h2 {
+  font-family: var(--fonte-titulo);
+  font-size: clamp(1.8rem, 3vw, 2.5rem);
+  font-weight: 700;
+  color: #fff;
+  line-height: 1.25;
+  margin: 14px 0 16px;
+}
+
+.vitrine-cta-texto p {
+  font-size: 0.95rem;
+  color: rgba(255,255,255,0.85);
+  line-height: 1.75;
+  max-width: 500px;
+  margin-bottom: 32px;
+}
+
+.vitrine-cta-botoes {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.vitrine-cta-botoes .btn-primario {
+  background: #fff;
+  color: var(--rosa-escuro);
+  box-shadow: 0 8px 22px rgba(0,0,0,0.15);
+}
+.vitrine-cta-botoes .btn-primario:hover,
+.vitrine-cta-botoes .btn-primario:focus-visible {
+  background: rgba(255,255,255,0.9);
+  color: var(--rosa-escuro);
+}
+
+.btn-wpp-inline {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--whatsapp);
+  color: #fff;
+  font-weight: 600;
+  font-size: 0.9rem;
+  padding: 12px 22px;
+  border-radius: 99px;
+  transition: background 0.25s ease, transform 0.2s ease;
+}
+.btn-wpp-inline:hover { background: var(--whatsapp-escuro); transform: translateY(-2px); }
+
+/* Preview mockup */
+.vitrine-preview-moldura {
+  width: 260px;
+  border-radius: 16px;
+  overflow: hidden;
+  background: rgba(255,255,255,0.12);
+  border: 1px solid rgba(255,255,255,0.25);
+  backdrop-filter: blur(8px);
+  box-shadow: 0 20px 60px rgba(0,0,0,0.2);
+  flex-shrink: 0;
+}
+
+.vitrine-preview-barra {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  padding: 10px 14px;
+  background: rgba(255,255,255,0.1);
+  border-bottom: 1px solid rgba(255,255,255,0.15);
+}
+
+.vitrine-preview-barra span {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.45);
+}
+
+.vitrine-preview-tela {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  padding: 48px 24px;
+  color: rgba(255,255,255,0.7);
+}
+
+.vitrine-preview-tela i { font-size: 2.6rem; color: rgba(255,255,255,0.85); }
+.vitrine-preview-tela p { font-size: 0.85rem; font-weight: 500; color: rgba(255,255,255,0.65); }
+
+@media (max-width: 900px) {
+  .vitrine-cta-container {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+  .vitrine-cta-texto p { max-width: 100%; margin-left: auto; margin-right: auto; }
+  .vitrine-cta-botoes { justify-content: center; }
+  .vitrine-preview-moldura { display: none; }
 }
 
 /* ===== MERCADO ===== */

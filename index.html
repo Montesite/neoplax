@@ -80,6 +80,7 @@
         <a href="#inicio">Início</a>
         <a href="#sobre">Sobre</a>
         <a href="#produtos">Produtos</a>
+        <a href="#vitrine">Vitrine</a>
         <a href="#contato">Contato</a>
       </nav>
       <a href="https://wa.me/5511933264264?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Neoplax%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." class="header-whatsapp" target="_blank" rel="noopener noreferrer">
@@ -96,6 +97,7 @@
     <a href="#inicio" class="nav-link">Início</a>
     <a href="#sobre" class="nav-link">Sobre</a>
     <a href="#produtos" class="nav-link">Produtos</a>
+    <a href="#vitrine" class="nav-link">Vitrine</a>
     <a href="#contato" class="nav-link">Contato</a>
     <a href="https://wa.me/5511933264264" class="nav-link nav-wpp" target="_blank" rel="noopener noreferrer">
       <i class="fab fa-whatsapp" aria-hidden="true"></i> WhatsApp
@@ -113,6 +115,9 @@
       <div class="hero-botoes">
         <a href="https://wa.me/5511933264264?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Neoplax%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." class="btn-primario" target="_blank" rel="noopener noreferrer">
           <i class="fab fa-whatsapp" aria-hidden="true"></i> Fale conosco
+        </a>
+        <a href="vitrine.html" class="btn-contorno">
+          <i class="fas fa-store" aria-hidden="true"></i> Ver vitrine
         </a>
         <a href="#produtos" class="btn-contorno">
           Conhecer produtos
@@ -208,6 +213,39 @@
           <h3>Linha farmacêutica</h3>
           <p>Soluções farmacêuticas desenvolvidas com foco no cuidado e bem-estar feminino.</p>
         </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== VITRINE ===== -->
+  <section id="vitrine" class="vitrine-cta">
+    <div class="container vitrine-cta-container fade-in">
+      <div class="vitrine-cta-icone" aria-hidden="true">
+        <i class="fas fa-store"></i>
+      </div>
+      <div class="vitrine-cta-texto">
+        <span class="etiqueta claro">Loja online</span>
+        <h2>Explore nossa vitrine de produtos</h2>
+        <p>Conheça toda a linha Neoplax — pentes, escovas, capas, borrifadores e muito mais. Navegue pelo catálogo completo e entre em contato para fazer seu pedido.</p>
+        <div class="vitrine-cta-botoes">
+          <a href="vitrine.html" class="btn-primario">
+            <i class="fas fa-store" aria-hidden="true"></i> Acessar vitrine
+          </a>
+          <a href="https://wa.me/5511933264264?text=Ol%C3%A1%2C%20gostaria%20de%20fazer%20um%20pedido%20Neoplax!" class="btn-wpp-inline" target="_blank" rel="noopener noreferrer">
+            <i class="fab fa-whatsapp" aria-hidden="true"></i> Fazer pedido
+          </a>
+        </div>
+      </div>
+      <div class="vitrine-cta-preview" aria-hidden="true">
+        <div class="vitrine-preview-moldura">
+          <div class="vitrine-preview-barra">
+            <span></span><span></span><span></span>
+          </div>
+          <div class="vitrine-preview-tela">
+            <i class="fas fa-store"></i>
+            <p>Vitrine Neoplax</p>
+          </div>
+        </div>
       </div>
     </div>
   </section>
@@ -309,11 +347,8 @@
               <textarea id="mensagem" name="mensagem" rows="4" required placeholder="Como podemos te ajudar?"></textarea>
             </div>
             <button type="submit" class="btn-primario btn-form">
-              <i class="fas fa-paper-plane" aria-hidden="true"></i> Enviar mensagem
+              <i class="fab fa-whatsapp" aria-hidden="true"></i> Enviar pelo WhatsApp
             </button>
-            <div class="form-sucesso" id="formSucesso" role="alert" hidden>
-              <i class="fas fa-check-circle" aria-hidden="true"></i> Mensagem registrada! Entraremos em contato em breve.
-            </div>
           </form>
         </div>
       </div>
@@ -508,8 +543,12 @@
     if (form) {
       form.addEventListener('submit', (e) => {
         e.preventDefault();
-        document.getElementById('formSucesso').hidden = false;
-        form.reset();
+        const nome = document.getElementById('nome').value.trim();
+        const telefone = document.getElementById('telefone').value.trim();
+        const email = document.getElementById('email').value.trim();
+        const mensagem = document.getElementById('mensagem').value.trim();
+        const texto = `Olá, vim pelo site da Neoplax!\n\n*Nome:* ${nome}\n*Telefone:* ${telefone}\n*E-mail:* ${email}\n\n*Mensagem:*\n${mensagem}`;
+        window.open('https://wa.me/5511933264264?text=' + encodeURIComponent(texto), '_blank', 'noopener,noreferrer');
       });
     }
   </script>
